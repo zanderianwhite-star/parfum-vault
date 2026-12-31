@@ -2,7 +2,7 @@
 
 A clickable demo of Parfum Vault, an app for collecting cologne and perfume.
 
-**Open the demo:** https://zanderianwhite-star.github.io/parfum-vault-demo/
+**Open the demo:** https://zanderianwhite-star.github.io/parfum-vault/
 
 The collection and prices are made up. Changes stay in your own browser.
 
